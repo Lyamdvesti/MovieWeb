@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Auth, settings and player pages don't need indexing
+Disallow: /signin
+Disallow: /signup
+Disallow: /forgot-password
+Disallow: /settings
+Disallow: /profile
+Disallow: /player/
+
+Sitemap: https://your-domain.vercel.app/sitemap.xml
